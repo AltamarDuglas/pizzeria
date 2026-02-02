@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Montserrat:wght@400;700&family=Creepster&display=swap');
+
+:root {
+  /* Colors - Don't Starve Palette */
+  --color-bg-paper: #e6d6ad;
+  --color-bg-dark: #1a1a1a;
+  --color-text-main: #2b2b2b;
+  --color-text-light: #f5f5f5;
+  --color-accent-blood: #8a0303;
+  --color-accent-highlight: #ffcc00;
+
+  /* HUD Specific Colors (Dark Gothic style) */
+  --color-hud-bg: #1a1a1a;
+  --color-hud-accent: #e6d6ad;
+  /* Parchment color */
+  --color-hud-border-light: #f5f5f5;
+
+  /* For sanity/hunger indicators */
+  --color-border-sketch: #111;
+
+  /* Fonts */
+  --font-title: 'Creepster', cursive;
+  --font-hand: 'Patrick Hand', cursive;
+  --font-body: 'Montserrat', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Effects */
+  --shadow-sketch: 2px 2px 0px var(--color-border-sketch);
+  --border-width-sketch: 2px;
+}
